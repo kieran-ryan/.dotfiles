@@ -1,0 +1,3 @@
+[submodule "vendor/r44vc0rp-skills"]
+	path = vendor/r44vc0rp-skills
+	url = https://github.com/R44VC0RP/skills.git
